@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,38 +7,246 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hassan E-Learning</title>
 
-    <style>
-        body {
-            
-             overflow: hidden;
-             background-color: #f5f5f5;
-             margin: 0;
-             padding: 0;
-             font-family: Arial, sans-serif;
-             }
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
 
-        .student img {
-            width: 90px;
-            height: 85px;
-            border-radius: 50%;
-            margin: 20px;
+    <style>
+
+        body {
+            background-color: #f1f5f9;
+            font-family: Arial, sans-serif;
         }
+
+        .main-container {
+            max-width: 1150px;
+            margin-top: 50px;
+            margin-bottom: 50px;
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .welcome-section {
+            background: linear-gradient(135deg, #123b70, #247ac0);
+            color: white;
+            padding: 55px 35px;
+            min-height: 600px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .welcome-section h1 {
+            font-size: 36px;
+            font-weight: bold;
+            line-height: 1.4;
+            margin-bottom: 20px;
+        }
+
+        .welcome-section h1 span {
+            color: #79d5ff;
+        }
+
+        .welcome-section h3 {
+            font-size: 20px;
+            margin-bottom: 25px;
+            color: #dceeff;
+        }
+
+        .welcome-section p {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-top: 25px;
+        }
+
+        .features span {
+            display: inline-block;
+            background-color: rgba(255,255,255,0.15);
+            padding: 10px 16px;
+            border-radius: 20px;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+
+        .role-section {
+            padding: 40px 35px;
+        }
+
+        .role-section h2 {
+            color: #174c7e;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: gray;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .role-card {
+            border: 1px solid #dce4ee;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 17px;
+            background-color: #fff;
+            transition: 0.3s;
+        }
+
+        .role-card:hover {
+            background-color: #f4f9ff;
+            border-color: #3985c9;
+            transform: translateY(-3px);
+        }
+
+        .role-card img {
+            width: 75px;
+            height: 75px;
+            object-fit: cover;
+            border-radius: 10px;
+            background-color: #edf4fb;
+        }
+
+        .role-card h4 {
+            font-size: 19px;
+            color: #204c75;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .role-card p {
+            font-size: 13px;
+            color: #777;
+            margin-bottom: 12px;
+        }
+
+        .role-card button {
+            padding: 7px 22px;
+        }
+
+        .footer-text {
+            color: #999;
+            font-size: 12px;
+            margin-top: 25px;
+        }
+
+        @media (max-width: 768px) {
+
+            .main-container {
+                margin-top: 15px;
+            }
+
+            .welcome-section {
+                min-height: auto;
+                padding: 40px 25px;
+            }
+
+            .welcome-section h1 {
+                font-size: 29px;
+            }
+
+            .role-section {
+                padding: 30px 20px;
+            }
+
+        }
+
     </style>
+
 </head>
 
 <body>
 
-    <div class="roleselect">
+    <div class="container main-container shadow">
 
-        <div class="student">
-            <img src="studentrole.png" alt="student image">
+        <div class="row">
+
+            <div class="col-md-6 welcome-section">
+
+                <h1>
+                    Welcome to <br>
+                    <span>Hassan E-Learning</span>
+                </h1>
+
+                <h3>Your Complete E-Learning Platform</h3>
+
+                <div class="features">
+
+                    <span>📚 Learn</span>
+                    <span>🌱 Grow</span>
+                    <span>🏆 Achieve</span>
+
+                </div>
+
+                <p>
+                    Learn from experienced teachers, explore
+                    new skills, improve your knowledge and
+                    build your future with Hassan E-Learning.
+                </p>
+
+            </div>
+
+            <div class="col-md-6 role-section">
+
+                <h2 class="text-center">
+                    Select Your Role
+                </h2>
+
+                <p class="subtitle text-center">
+                    Choose your account type to continue
+                </p>
+
+                <div class="role-card text-center">
+
+                    <img src="studentrole.png" alt="Student">
+
+                    <h4>Student</h4>
+
+                    <p>Access courses and learning materials</p>
+
+                    <button class="btn btn-primary btn-sm">
+                        Select
+                    </button>
+
+                </div>
+
+                <div class="role-card text-center">
+
+                    <img src="teacher_HD.png" alt="Teacher">
+
+                    <h4>Teacher</h4>
+
+                    <p>Manage courses and teach students</p>
+
+                    <button class="btn btn-primary btn-sm">
+                        Select
+                    </button>
+
+                </div>
+
+                <div class="role-card text-center">
+
+                    <img src="admin_HD.png" alt="Admin">
+
+                    <h4>Admin</h4>
+
+                    <p>Manage platform and users</p>
+
+                    <button class="btn btn-primary btn-sm">
+                        Select
+                    </button>
+
+                </div>
+
+                <p class="footer-text text-center">
+                    © 2026 Hassan E-Learning. All Rights Reserved.
+                </p>
+
+            </div>
+
         </div>
-
-        <div class="teacher"></div>
-
-        <div class="admin"></div>
 
     </div>
 
 </body>
+
 </html>
