@@ -5,48 +5,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hassan E-Learning</title>
 
-<<<<<<< HEAD
-=======
-    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
->>>>>>> c5171095ab6bc1679c737d8a5f0bb5c1abcdb9b2
+    <title>Hassan E-Learning</title>
 
     <style>
 
+        * {
+            box-sizing: border-box;
+        }
+
         body {
-            background-color: #f1f5f9;
+            background: #eef3f9;
             font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px 15px;
         }
 
         .main-container {
             max-width: 1150px;
-            margin-top: 50px;
-            margin-bottom: 50px;
-<<<<<<< HEAD
-            background-color: white;  
-=======
+            margin: 30px auto;
             background-color: white;
->>>>>>> c5171095ab6bc1679c737d8a5f0bb5c1abcdb9b2
-            border-radius: 15px;
+            border-radius: 18px;
             overflow: hidden;
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.10);
         }
 
+        .row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+        }
+
+        /* Welcome Section */
+
         .welcome-section {
-            background: linear-gradient(135deg, #123b70, #247ac0);
+            background: linear-gradient(145deg, #102f59, #1768a9, #2489c9);
             color: white;
-            padding: 55px 35px;
-            min-height: 600px;
+            padding: 55px 40px;
+            min-height: 650px;
+
             display: flex;
             flex-direction: column;
             justify-content: center;
         }
 
         .welcome-section h1 {
-            font-size: 36px;
+            font-size: 38px;
             font-weight: bold;
             line-height: 1.4;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
         }
 
         .welcome-section h1 span {
@@ -61,131 +67,192 @@
 
         .welcome-section p {
             font-size: 16px;
-            line-height: 1.8;
+            line-height: 1.9;
             margin-top: 25px;
+            color: #e5f2ff;
+        }
+
+        .features {
+            margin-top: 10px;
         }
 
         .features span {
             display: inline-block;
-            background-color: rgba(255,255,255,0.15);
-            padding: 10px 16px;
-            border-radius: 20px;
-            margin-right: 8px;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 11px 18px;
+            border-radius: 25px;
+            margin-right: 7px;
             margin-bottom: 8px;
+            font-size: 14px;
         }
 
+        /* Role Section */
+
         .role-section {
-            padding: 40px 35px;
+            padding: 45px 35px;
+            background-color: #ffffff;
         }
 
         .role-section h2 {
             color: #174c7e;
+            font-size: 28px;
             font-weight: bold;
-            margin-bottom: 8px;
+            margin-bottom: 10px;
         }
 
         .subtitle {
-            color: gray;
+            color: #8290a0;
             font-size: 14px;
-            margin-bottom: 25px;
+            margin-bottom: 30px;
         }
 
-<<<<<<< HEAD
-       .role-card {
-    width: 40%;
-    min-height: 100px;
-    margin: 15px 0;
-    padding: 25px 15px;
-    border-radius: 12px;
-    color: white;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
-    transition: 0.3s;
-    float: left;
-}
-=======
+        /* Role Cards */
+
         .role-card {
-            border: 1px solid #dce4ee;
-            border-radius: 12px;
-            padding: 15px;
-            margin-bottom: 17px;
-            background-color: #fff;
-            transition: 0.3s;
+            width: 100%;
+            min-height: 120px;
+            margin: 16px 0;
+            padding: 18px 15px;
+
+            background: #f8fbff;
+            border: 1px solid #e1eaf4;
+            border-radius: 14px;
+
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+
+            display: flex;
+            align-items: center;
+            gap: 18px;
+
+            transition: all 0.3s ease;
         }
->>>>>>> c5171095ab6bc1679c737d8a5f0bb5c1abcdb9b2
 
         .role-card:hover {
-            background-color: #f4f9ff;
+            transform: translateY(-5px);
+            background-color: #ffffff;
             border-color: #3985c9;
-            transform: translateY(-3px);
+            box-shadow: 0 9px 22px rgba(35, 105, 165, 0.13);
         }
 
         .role-card img {
             width: 75px;
             height: 75px;
             object-fit: cover;
-            border-radius: 10px;
+            border-radius: 12px;
             background-color: #edf4fb;
+            padding: 5px;
+        }
+
+        .role-info {
+            flex: 1;
+            text-align: left;
         }
 
         .role-card h4 {
             font-size: 19px;
             color: #204c75;
-            margin-top: 10px;
+            margin: 0 0 7px;
             font-weight: bold;
         }
 
         .role-card p {
             font-size: 13px;
-            color: #777;
-            margin-bottom: 12px;
+            color: #7b8794;
+            margin: 0;
+            line-height: 1.5;
         }
 
         .role-card button {
-            padding: 7px 22px;
+            padding: 9px 20px;
+            background: #1768a9;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: bold;
+            transition: 0.3s;
         }
 
-        .footer-text {
-            color: #999;
-            font-size: 12px;
-            margin-top: 25px;
+        .role-card button:hover {
+            background: #104c7e;
         }
+
+        /* Footer */
+
+        .footer-text {
+            color: #9aa5b1;
+            font-size: 12px;
+            margin-top: 35px;
+            text-align: center;
+        }
+
+        /* Mobile Responsive Design */
 
         @media (max-width: 768px) {
 
+            body {
+                padding: 10px;
+            }
+
             .main-container {
-                margin-top: 15px;
+                margin: 10px auto;
+            }
+
+            .row {
+                grid-template-columns: 1fr;
             }
 
             .welcome-section {
                 min-height: auto;
-                padding: 40px 25px;
+                padding: 45px 25px;
             }
 
             .welcome-section h1 {
-                font-size: 29px;
+                font-size: 30px;
             }
 
             .role-section {
-                padding: 30px 20px;
+                padding: 35px 20px;
+            }
+
+            .role-section h2 {
+                font-size: 25px;
+            }
+
+        }
+
+        @media (max-width: 400px) {
+
+            .role-card {
+                gap: 10px;
+                padding: 13px 10px;
+            }
+
+            .role-card img {
+                width: 55px;
+                height: 55px;
+            }
+
+            .role-card button {
+                padding: 8px 12px;
             }
 
         }
 
     </style>
 
-<<<<<<< HEAD
-   
-=======
->>>>>>> c5171095ab6bc1679c737d8a5f0bb5c1abcdb9b2
 </head>
 
 <body>
 
-    <div class="container main-container shadow">
+    <div class="main-container">
 
         <div class="row">
 
-            <div class="col-md-6 welcome-section">
+            <!-- Welcome Section -->
+
+            <div class="welcome-section">
 
                 <h1>
                     Welcome to <br>
@@ -210,71 +277,81 @@
 
             </div>
 
-            <div class="col-md-6 role-section">
+            <!-- Role Selection Section -->
 
-                <h2 class="text-center">
+            <div class="role-section">
+
+                <h2 style="text-align: center;">
                     Select Your Role
                 </h2>
 
-                <p class="subtitle text-center">
+                <p class="subtitle" style="text-align: center;">
                     Choose your account type to continue
                 </p>
 
-                <div class="role-card text-center">
+                <!-- Student Card -->
+
+                <div class="role-card">
 
                     <img src="studentrole.png" alt="Student">
 
-                    <h4>Student</h4>
+                    <div class="role-info">
 
-                    <p>Access courses and learning materials</p>
+                        <h4>Student</h4>
 
-<<<<<<< HEAD
-                    <button class="btn btn-primary btn-sm" id="student">
-=======
-                    <button class="btn btn-primary btn-sm">
->>>>>>> c5171095ab6bc1679c737d8a5f0bb5c1abcdb9b2
+                        <p>Access courses and learning materials</p>
+
+                    </div>
+
+                    <button id="student">
                         Select
                     </button>
 
                 </div>
 
-                <div class="role-card text-center">
+                <!-- Teacher Card -->
+
+                <div class="role-card">
 
                     <img src="teacher_HD.png" alt="Teacher">
 
-                    <h4>Teacher</h4>
+                    <div class="role-info">
 
-                    <p>Manage courses and teach students</p>
+                        <h4>Teacher</h4>
 
-<<<<<<< HEAD
-                    <button class="btn btn-primary btn-sm" id="teacher">
-=======
-                    <button class="btn btn-primary btn-sm">
->>>>>>> c5171095ab6bc1679c737d8a5f0bb5c1abcdb9b2
+                        <p>Manage courses and teach students</p>
+
+                    </div>
+
+                    <button id="teacher">
                         Select
                     </button>
 
                 </div>
 
-                <div class="role-card text-center">
+                <!-- Admin Card -->
+
+                <div class="role-card">
 
                     <img src="admin_HD.png" alt="Admin">
 
-                    <h4>Admin</h4>
+                    <div class="role-info">
 
-                    <p>Manage platform and users</p>
+                        <h4>Admin</h4>
 
-<<<<<<< HEAD
-                    <button class="btn btn-primary btn-sm" id="admin">
-=======
-                    <button class="btn btn-primary btn-sm">
->>>>>>> c5171095ab6bc1679c737d8a5f0bb5c1abcdb9b2
+                        <p>Manage platform and users</p>
+
+                    </div>
+
+                    <button id="admin">
                         Select
                     </button>
 
                 </div>
 
-                <p class="footer-text text-center">
+                <!-- Footer -->
+
+                <p class="footer-text">
                     © 2026 Hassan E-Learning. All Rights Reserved.
                 </p>
 
@@ -284,12 +361,8 @@
 
     </div>
 
+    <script src="JavaScript/ForIndex.js"></script>
+
 </body>
 
-<<<<<<< HEAD
-<script src="JavaScript/ForIndex.js"></script>
-
-     
-=======
->>>>>>> c5171095ab6bc1679c737d8a5f0bb5c1abcdb9b2
 </html>
