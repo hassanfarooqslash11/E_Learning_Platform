@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hassan E-Learning</title>
+
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            min-height: 100vh;
+            background-color: #f4f6fa;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* SIDEBAR */
+
+        .Dashboard {
+            width: 270px;
+            min-height: 100vh;
+            background: linear-gradient(180deg, #3d04f9, #2600a8);
+            padding: 30px 20px;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        .Dashboard h2 {
+            font-size: 23px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .Dashboard hr {
+            border-color: rgba(255,255,255,0.5);
+        }
+
+        .Dashboard nav ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 55px;
+        }
+
+        .Dashboard nav ul li {
+            padding: 14px 15px;
+            margin-bottom: 12px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .Dashboard nav ul li:hover {
+            background-color: white;
+            color: #3d04f9;
+            padding-left: 25px;
+        }
+
+        .Dashboard footer {
+            margin-top: 80px;
+            font-size: 13px;
+            color: #ddd;
+        }
+
+        /* MAIN CONTENT */
+
+        .righttop {
+            flex: 1;
+            min-width: 0;
+            padding: 25px 35px;
+        }
+
+        /* USER PROFILE */
+
+        .topsection {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .userdata {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            margin-bottom: 20px;
+        }
+
+        .displayname {
+            font-size: 20px;
+            font-weight: bold;
+            color: #222;
+        }
+
+        .displayemail {
+            font-size: 14px;
+            color: #777;
+            margin-top: 5px;
+        }
+
+        /* QUOTE */
+
+        .quote {
+            width: 100%;
+            margin: 20px 0;
+            padding: 25px;
+            background-color: white;
+            border-radius: 12px;
+            border-left: 5px solid darkcyan;
+        }
+
+        .quote h3 {
+            color: darkcyan;
+            font-size: 24px;
+            line-height: 1.5;
+        }
+
+        /* COURSE CARDS */
+
+      .role-card {
+    width: 40%;
+    min-height: 100px;
+    margin: 15px 0;
+    padding: 25px 15px;
+    border-radius: 12px;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+    transition: 0.3s;
+    float: left;
+}
+
+        .role-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.18);
+        }
+
+        .role-card h1 {
+            font-size: 22px;
+        }
+
+        .count,
+        .count-certi {
+            font-size: 30px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 768px) {
+
+            body {
+                flex-direction: column;
+            }
+
+            .Dashboard {
+                width: 100%;
+                min-height: auto;
+            }
+
+            .Dashboard nav ul {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 5px;
+                margin-top: 20px;
+            }
+
+            .Dashboard nav ul li {
+                margin: 0;
+            }
+
+            .Dashboard footer {
+                margin-top: 20px;
+            }
+
+            .righttop {
+                padding: 20px;
+            }
+
+            .role-card {
+                width: 100%;
+                margin: 15px 0;
+            }
+
+            .quote h3 {
+                font-size: 19px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <div class="Dashboard">
+
+        <h2>Hassan E-Learning</h2>
+
+        <hr>
+
+        <nav>
+            <ul>
+                <li>HOME</li>
+                <li>COURSES</li>
+                <li>CONTACT</li>
+                <li>ABOUT</li>
+                <li>COMPLAINTS</li>
+            </ul>
+        </nav>
+
+        <hr>
+
+        <footer>
+            <p>Copyright © 2026.</p>
+        </footer>
+
+    </div>
+
+
+    <!-- MAIN CONTENT -->
+
+    <div class="righttop">
+
+        <div class="topsection">
+
+            <!-- USER INFORMATION -->
+
+            <div class="userdata">
+
+                <div class="displayname">
+                    Hello, Hassan
+                </div>
+
+                <div class="displayemail">
+                    hassan@example.com
+                </div>
+
+            </div>
+
+
+            <!-- WELCOME QUOTE -->
+
+            <div class="quote">
+
+                <h3>
+                    Learning is the only way to grow...
+                    <br>
+                    Building an educated young generation.
+                </h3>
+
+            </div>
+
+            <hr>
+
+
+            <!-- DASHBOARD HEADING -->
+
+            <h1 class="m-4">My Dashboard</h1>
+
+
+            <!-- COURSE CARDS -->
+
+            <div class="role-card bg-primary text-center">
+
+                <h1>Enrolled Courses</h1>
+
+                <div class="count">
+                    05
+                </div>
+
+            </div>
+
+
+            <div class="role-card bg-success text-center">
+
+                <h1>Completed Certificates</h1>
+
+                <div class="count-certi">
+                    03
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="JavaScript/ForHome.js"></script>
+
+</body>
+</html>
